@@ -1,0 +1,7 @@
+# Heavy model files — download via scripts/download_models.sh
+models/*.gguf
+
+# Runtime
+.llm/
+__pycache__/
+*.pyc
